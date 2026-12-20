@@ -1,0 +1,3136 @@
+{
+  "dependencies": [
+    {
+      "sourceFile": "carddemo/cbl/CBACT04C.cbl",
+      "targetFile": "CVTRA01Y.cpy",
+      "dependencyType": "COPY",
+      "lineNumber": 0,
+      "context": "Verified local REKT dependency export; no Neo4j query or new parser execution."
+    },
+    {
+      "sourceFile": "carddemo/cbl/CBACT04C.cbl",
+      "targetFile": "CVACT03Y.cpy",
+      "dependencyType": "COPY",
+      "lineNumber": 0,
+      "context": "Verified local REKT dependency export; no Neo4j query or new parser execution."
+    },
+    {
+      "sourceFile": "carddemo/cbl/CBACT04C.cbl",
+      "targetFile": "CVTRA02Y.cpy",
+      "dependencyType": "COPY",
+      "lineNumber": 0,
+      "context": "Verified local REKT dependency export; no Neo4j query or new parser execution."
+    },
+    {
+      "sourceFile": "carddemo/cbl/CBACT04C.cbl",
+      "targetFile": "CVACT01Y.cpy",
+      "dependencyType": "COPY",
+      "lineNumber": 0,
+      "context": "Verified local REKT dependency export; no Neo4j query or new parser execution."
+    },
+    {
+      "sourceFile": "carddemo/cbl/CBACT04C.cbl",
+      "targetFile": "CVTRA05Y.cpy",
+      "dependencyType": "COPY",
+      "lineNumber": 0,
+      "context": "Verified local REKT dependency export; no Neo4j query or new parser execution."
+    },
+    {
+      "sourceFile": "carddemo/cbl/CBACT04C.cbl",
+      "targetFile": "CEE3ABD",
+      "dependencyType": "CALL",
+      "lineNumber": 0,
+      "context": "Verified local REKT dependency export; no Neo4j query or new parser execution."
+    }
+  ],
+  "copybookUsage": {
+    "carddemo/cbl/CBACT04C.cbl": [
+      "CVACT01Y.cpy",
+      "CVACT03Y.cpy",
+      "CVTRA01Y.cpy",
+      "CVTRA02Y.cpy",
+      "CVTRA05Y.cpy"
+    ]
+  },
+  "reverseDependencies": {
+    "CVACT01Y.cpy": [
+      "carddemo/cbl/CBACT04C.cbl"
+    ],
+    "CVACT03Y.cpy": [
+      "carddemo/cbl/CBACT04C.cbl"
+    ],
+    "CVTRA01Y.cpy": [
+      "carddemo/cbl/CBACT04C.cbl"
+    ],
+    "CVTRA02Y.cpy": [
+      "carddemo/cbl/CBACT04C.cbl"
+    ],
+    "CVTRA05Y.cpy": [
+      "carddemo/cbl/CBACT04C.cbl"
+    ]
+  },
+  "mermaidDiagram": "graph TB\n    %% Deterministic view of supplied relationships, not proof of complete REKT evidence.\n    N0[\u0022CEE3ABD\u0022]\n    N1[\u0022CVACT01Y.cpy\u0022]\n    N2[\u0022CVACT03Y.cpy\u0022]\n    N3[\u0022CVTRA01Y.cpy\u0022]\n    N4[\u0022CVTRA02Y.cpy\u0022]\n    N5[\u0022CVTRA05Y.cpy\u0022]\n    N6[\u0022carddemo/cbl/CBACT04C.cbl\u0022]\n    N6 --\u003E|\u0022CALL\u0022| N0\n    N6 --\u003E|\u0022COPY\u0022| N1\n    N6 --\u003E|\u0022COPY\u0022| N2\n    N6 --\u003E|\u0022COPY\u0022| N3\n    N6 --\u003E|\u0022COPY\u0022| N4\n    N6 --\u003E|\u0022COPY\u0022| N5\n",
+  "analysisInsights": "Evidence diagnostics:\ncarddemo/cpy/CVTRA01Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.\ncarddemo/cpy/CVACT03Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.\ncarddemo/cpy/CVTRA02Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.\ncarddemo/cpy/CVACT01Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.\ncarddemo/cpy/CVTRA05Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.\nDependency coverage and current source/export/definition hashes verified from local REKT disk exports. Neo4j was not queried; no parser was executed by this gate.\n\nAI advisory commentary (not dependency facts):\n## Scope and evidence caveat\n\nThis is a **sampled dependency inventory**, not a complete project graph. The only asserted usage relationship provided is:\n\n- \u0060carddemo/cbl/CBACT04C.cbl\u0060 uses:\n  - \u0060CVACT01Y.cpy\u0060\n  - \u0060CVACT03Y.cpy\u0060\n  - \u0060CVTRA01Y.cpy\u0060\n  - \u0060CVTRA02Y.cpy\u0060\n  - \u0060CVTRA05Y.cpy\u0060\n\nThe diagnostics also state that these copybooks are **hash-bound COPY definitions of \u0060CBACT04C.cbl\u0060**, with **no standalone parser coverage** and no asserted COPY self-edges. Neo4j was not queried and no parser was executed during this gate.\n\nSo the observations below are architectural commentary on the supplied evidence, not claims about the full COBOL system.\n\n---\n\n## Dependency structure observed\n\nThe sampled structure is a simple **program-to-copybook fan-out** pattern:\n\n\u0060\u0060\u0060text\nCBACT04C.cbl\n \u251C\u2500\u2500 CVACT01Y.cpy\n \u251C\u2500\u2500 CVACT03Y.cpy\n \u251C\u2500\u2500 CVTRA01Y.cpy\n \u251C\u2500\u2500 CVTRA02Y.cpy\n \u2514\u2500\u2500 CVTRA05Y.cpy\n\u0060\u0060\u0060\n\nWithin the provided data:\n\n- \u0060CBACT04C.cbl\u0060 is the only program shown.\n- The listed copybooks are dependencies of that program.\n- No dependency edges among the copybooks are asserted.\n- No reverse usage from other programs is shown.\n- No cycles, shared-copybook reuse, or layered dependency chains are evidenced by this sample.\n\nBecause the inventory is incomplete, this should be read as: **the sample shows \u0060CBACT04C.cbl\u0060 depending on several copybooks**, not that these copybooks are exclusive to it or independent from the rest of the application.\n\n---\n\n## Architectural interpretation\n\nThe visible design suggests that \u0060CBACT04C.cbl\u0060 relies on multiple included copybook definitions. This is common in COBOL systems where copybooks provide shared record layouts, screen structures, working-storage definitions, linkage sections, constants, or interface structures.\n\nHowever, the diagnostics indicate the selected copybooks are **hash-bound to this specific program extraction**, and there is **no standalone parser coverage**. That means the evidence is strong for inclusion by \u0060CBACT04C.cbl\u0060, but weak for broader architectural claims about those copybooks as independently parsed assets.\n\nA safe interpretation is:\n\n- \u0060CBACT04C.cbl\u0060 has a moderate local include footprint.\n- Its build or analysis context depends on these copybook definitions being available.\n- The copybooks are part of the program\u2019s compilation or source-expansion context.\n- The sample does not establish whether these copybooks are shared, reusable, layered, nested, or domain-specific beyond this program.\n\n---\n\n## Modularity observations\n\nFrom the supplied dependency sample, the program appears to be organized around externalized definitions rather than having all definitions embedded directly in the \u0060.cbl\u0060 file. That can be positive for maintainability when copybooks are stable and consistently reused.\n\nPotential modularity benefits, if these copybooks are intentionally scoped:\n\n- Reduced duplication of common structures.\n- Easier change management for shared layouts.\n- Cleaner separation between procedural code and reusable definitions.\n- More consistent interfaces if the same copybooks are used across programs.\n\nPotential modularity concerns, if these copybooks are highly coupled to \u0060CBACT04C.cbl\u0060:\n\n- Changes to a copybook may require recompilation or regression testing of the program.\n- The program\u2019s behavior may be harder to understand without expanding the COPY context.\n- If copybooks contain mixed concerns, they may increase implicit coupling.\n- If the same copybook is reused elsewhere, changes could have wider impact than visible in this sample.\n\nThese are recommendations and cautions, not dependency facts.\n\n---\n\n## Recommendations\n\n1. **Treat \u0060CBACT04C.cbl\u0060 and its listed copybooks as one local analysis unit.**  \n   Since the copybooks are hash-bound to this program extraction, impact review for \u0060CBACT04C.cbl\u0060 should include the five referenced copybooks.\n\n2. **Avoid assuming copybook independence.**  \n   The absence of asserted copybook-to-copybook edges does not prove there are no nested COPY statements or external relationships; it only means none are provided here.\n\n3. **Validate standalone copybook coverage before making reuse claims.**  \n   If architectural decisions depend on whether \u0060CVACT01Y\u0060, \u0060CVACT03Y\u0060, \u0060CVTRA01Y\u0060, \u0060CVTRA02Y\u0060, or \u0060CVTRA05Y\u0060 are shared assets, they should be analyzed with broader parser or graph coverage.\n\n4. **Classify copybooks by role if more metadata becomes available.**  \n   Without inferring from filenames, useful categories would be: data layouts, linkage records, screen maps, constants, working-storage fragments, or transaction/interface structures.\n\n5. **Use cautious impact analysis.**  \n   Any modification to one of the listed copybooks should be considered potentially impactful to \u0060CBACT04C.cbl\u0060. Broader impact cannot be determined from this sample alone.\n\n---\n\n## Summary\n\nThe sampled architecture shows a single COBOL program, \u0060CBACT04C.cbl\u0060, with a fan-out dependency on five copybooks. The evidence supports local COPY inclusion relationships but does not support conclusions about global reuse, nested dependencies, cycles, data flow, or independence. From a modularity perspective, this is a conventional COBOL structure, but reliable architectural conclusions would require broader parser or graph coverage.",
+  "evidenceDiagnostics": [
+    "carddemo/cpy/CVTRA01Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.",
+    "carddemo/cpy/CVACT03Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.",
+    "carddemo/cpy/CVTRA02Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.",
+    "carddemo/cpy/CVACT01Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.",
+    "carddemo/cpy/CVTRA05Y.cpy: selected copybook is a hash-bound COPY definition of carddemo/cbl/CBACT04C.cbl; no standalone parser coverage, program facts or COPY self-edge is asserted.",
+    "Dependency coverage and current source/export/definition hashes verified from local REKT disk exports. Neo4j was not queried; no parser was executed by this gate."
+  ],
+  "runtimeRequirements": [
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "OPEN",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "OPEN",
+        "grammarRule": "OpenStatement",
+        "sourceText": "OPEN INPUT TCATBAL-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 236,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "OpenStatement",
+          "children": [
+            {
+              "token": "OPEN"
+            },
+            {
+              "token": "INPUT"
+            },
+            {
+              "token": "TCATBAL-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              236,
+              12
+            ],
+            "end": [
+              236,
+              34
+            ]
+          },
+          "textSha256": "f861a193f0dbe963e59fca40657688ffd828881efedf70006bf661ec040abba8"
+        },
+        "fileOperands": [
+          "TCATBAL-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "TCATBAL-FILE",
+            "assignment": "TCATBALF",
+            "organization": "INDEXED",
+            "accessMode": "SEQUENTIAL",
+            "records": [
+              "FD-TRAN-CAT-BAL-RECORD"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "TCATBAL-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "TCATBALF"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-TRAN-CAT-KEY"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "TCATBALF-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  28,
+                  12
+                ],
+                "end": [
+                  32,
+                  50
+                ]
+              },
+              "textSha256": "e79df0d095539b3731ae05974189afeff4fa074fbe24afd73971afb4413db6bb"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "TCATBAL-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  61,
+                  8
+                ],
+                "end": [
+                  61,
+                  24
+                ]
+              },
+              "textSha256": "b6ebb7d88a5c94d2864dab8224e63aca57583887baf223e74c5e106a996aded0"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "OPEN",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "OPEN",
+        "grammarRule": "OpenStatement",
+        "sourceText": "OPEN INPUT XREF-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 254,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "OpenStatement",
+          "children": [
+            {
+              "token": "OPEN"
+            },
+            {
+              "token": "INPUT"
+            },
+            {
+              "token": "XREF-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              254,
+              12
+            ],
+            "end": [
+              254,
+              31
+            ]
+          },
+          "textSha256": "dc6e3ebf6ad02006c099b4754c136ff559799985092bd6ecbdf67cfe8c7ce7b4"
+        },
+        "fileOperands": [
+          "XREF-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "XREF-FILE",
+            "assignment": "XREFFILE",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-XREFFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "XREF-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "XREFFILE"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-XREF-CARD-NUM"
+                },
+                {
+                  "token": "ALTERNATE"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-XREF-ACCT-ID"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "XREFFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  34,
+                  12
+                ],
+                "end": [
+                  39,
+                  50
+                ]
+              },
+              "textSha256": "2291ba55e3348deb68676ca51116f5ff04915430165c6ba1d3f7f7a57e99690e"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "XREF-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  69,
+                  8
+                ],
+                "end": [
+                  69,
+                  21
+                ]
+              },
+              "textSha256": "d54305c57aa4ace29a326d4a7ff67e653ad23ab975d47b6a6d56bfb0caf07769"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "OPEN",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "OPEN",
+        "grammarRule": "OpenStatement",
+        "sourceText": "OPEN INPUT DISCGRP-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 272,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "OpenStatement",
+          "children": [
+            {
+              "token": "OPEN"
+            },
+            {
+              "token": "INPUT"
+            },
+            {
+              "token": "DISCGRP-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              272,
+              12
+            ],
+            "end": [
+              272,
+              34
+            ]
+          },
+          "textSha256": "3de7d552e5cf08ec3a02d0758ccc319af0cb8ee295c1d126380568246ca436e0"
+        },
+        "fileOperands": [
+          "DISCGRP-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "DISCGRP-FILE",
+            "assignment": "DISCGRP",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-DISCGRP-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "DISCGRP"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-DISCGRP-KEY"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "DISCGRP-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  47,
+                  12
+                ],
+                "end": [
+                  51,
+                  49
+                ]
+              },
+              "textSha256": "124705c2f1a11dac484f232daf794e256258ae953bd4f43bf07b62e65d4c1eac"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  76,
+                  8
+                ],
+                "end": [
+                  76,
+                  24
+                ]
+              },
+              "textSha256": "f2d80522fcc63fc61d1803a7681e5ea6e82bdea6453633d5911d655bc8fb48c4"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "OPEN",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "OPEN",
+        "grammarRule": "OpenStatement",
+        "sourceText": "OPEN I-O ACCOUNT-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 291,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "OpenStatement",
+          "children": [
+            {
+              "token": "OPEN"
+            },
+            {
+              "token": "I-O"
+            },
+            {
+              "token": "ACCOUNT-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              291,
+              12
+            ],
+            "end": [
+              291,
+              32
+            ]
+          },
+          "textSha256": "0402ca703ea94a9af37f790efc575fc5ba48bb3d150f1c2ac9f4c08f0c2aac4a"
+        },
+        "fileOperands": [
+          "ACCOUNT-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "ACCOUNT-FILE",
+            "assignment": "ACCTFILE",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-ACCTFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "ACCTFILE"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-ACCT-ID"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "ACCTFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  41,
+                  12
+                ],
+                "end": [
+                  45,
+                  50
+                ]
+              },
+              "textSha256": "6c4c9b7e94f6ce76ec1b3b00a6c1698d25b32f3864e2b4686f0b6b6b684f918e"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  84,
+                  8
+                ],
+                "end": [
+                  84,
+                  24
+                ]
+              },
+              "textSha256": "ee3ec74e34dc8333ac5d245d4b4138d409e9032c0b56ead164869a2d5526f1ee"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "OPEN",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "OPEN",
+        "grammarRule": "OpenStatement",
+        "sourceText": "OPEN OUTPUT TRANSACT-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 309,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "OpenStatement",
+          "children": [
+            {
+              "token": "OPEN"
+            },
+            {
+              "token": "OUTPUT"
+            },
+            {
+              "token": "TRANSACT-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              309,
+              12
+            ],
+            "end": [
+              309,
+              36
+            ]
+          },
+          "textSha256": "2a3921fbdf280755650dbb6e6cb5976c48d35fd3d20be1f5ab0fa9878048289f"
+        },
+        "fileOperands": [
+          "TRANSACT-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "TRANSACT-FILE",
+            "assignment": "TRANSACT",
+            "organization": "SEQUENTIAL",
+            "accessMode": "SEQUENTIAL",
+            "records": [
+              "FD-TRANFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "TRANSACT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "TRANSACT"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "TRANFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  53,
+                  12
+                ],
+                "end": [
+                  56,
+                  50
+                ]
+              },
+              "textSha256": "f2263f60c9e6c3d38396319d9f1e00661e8f2201a51616c6171eeb74b9d2ab15"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "TRANSACT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  89,
+                  8
+                ],
+                "end": [
+                  89,
+                  25
+                ]
+              },
+              "textSha256": "ab8717ce4b760259d62813378796780acce96a2c4e3608fb1c9e27357af794ce"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "READ",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "READ",
+        "grammarRule": "FileStatement",
+        "sourceText": "READ TCATBAL-FILE INTO TRAN-CAT-BAL-RECORD",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 326,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "FileStatement",
+          "children": [
+            {
+              "token": "READ"
+            },
+            {
+              "token": "TCATBAL-FILE"
+            },
+            {
+              "token": "INTO"
+            },
+            {
+              "token": "TRAN-CAT-BAL-RECORD"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              326,
+              12
+            ],
+            "end": [
+              326,
+              53
+            ]
+          },
+          "textSha256": "7dadea24089be962f90bb5de376b2bcab2df79fafbf40cc68a55373cb27da290"
+        },
+        "fileOperands": [
+          "TCATBAL-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "TCATBAL-FILE",
+            "assignment": "TCATBALF",
+            "organization": "INDEXED",
+            "accessMode": "SEQUENTIAL",
+            "records": [
+              "FD-TRAN-CAT-BAL-RECORD"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "TCATBAL-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "TCATBALF"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-TRAN-CAT-KEY"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "TCATBALF-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  28,
+                  12
+                ],
+                "end": [
+                  32,
+                  50
+                ]
+              },
+              "textSha256": "e79df0d095539b3731ae05974189afeff4fa074fbe24afd73971afb4413db6bb"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "TCATBAL-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  61,
+                  8
+                ],
+                "end": [
+                  61,
+                  24
+                ]
+              },
+              "textSha256": "b6ebb7d88a5c94d2864dab8224e63aca57583887baf223e74c5e106a996aded0"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "REWRITE",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "REWRITE",
+        "grammarRule": "FileStatement",
+        "sourceText": "REWRITE FD-ACCTFILE-REC FROM ACCOUNT-RECORD",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 356,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "FileStatement",
+          "children": [
+            {
+              "token": "REWRITE"
+            },
+            {
+              "token": "FD-ACCTFILE-REC"
+            },
+            {
+              "token": "FROM"
+            },
+            {
+              "token": "ACCOUNT-RECORD"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              356,
+              12
+            ],
+            "end": [
+              356,
+              55
+            ]
+          },
+          "textSha256": "a76e34570d0d6a5d413e5e5765082d1e510f0fcfe603877307bde097748867bf"
+        },
+        "fileOperands": [
+          "FD-ACCTFILE-REC"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "ACCOUNT-FILE",
+            "assignment": "ACCTFILE",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-ACCTFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "ACCTFILE"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-ACCT-ID"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "ACCTFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  41,
+                  12
+                ],
+                "end": [
+                  45,
+                  50
+                ]
+              },
+              "textSha256": "6c4c9b7e94f6ce76ec1b3b00a6c1698d25b32f3864e2b4686f0b6b6b684f918e"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  84,
+                  8
+                ],
+                "end": [
+                  84,
+                  24
+                ]
+              },
+              "textSha256": "ee3ec74e34dc8333ac5d245d4b4138d409e9032c0b56ead164869a2d5526f1ee"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "READ",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "READ",
+        "grammarRule": "FileStatement",
+        "sourceText": "READ ACCOUNT-FILE INTO ACCOUNT-RECORD",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 373,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "FileStatement",
+          "children": [
+            {
+              "token": "READ"
+            },
+            {
+              "token": "ACCOUNT-FILE"
+            },
+            {
+              "token": "INTO"
+            },
+            {
+              "token": "ACCOUNT-RECORD"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              373,
+              12
+            ],
+            "end": [
+              373,
+              48
+            ]
+          },
+          "textSha256": "a92a8317fc7465e56c0f4613436b4f5ec8cf55ed7ee7276c19d74ae2eed78e32"
+        },
+        "fileOperands": [
+          "ACCOUNT-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "ACCOUNT-FILE",
+            "assignment": "ACCTFILE",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-ACCTFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "ACCTFILE"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-ACCT-ID"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "ACCTFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  41,
+                  12
+                ],
+                "end": [
+                  45,
+                  50
+                ]
+              },
+              "textSha256": "6c4c9b7e94f6ce76ec1b3b00a6c1698d25b32f3864e2b4686f0b6b6b684f918e"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  84,
+                  8
+                ],
+                "end": [
+                  84,
+                  24
+                ]
+              },
+              "textSha256": "ee3ec74e34dc8333ac5d245d4b4138d409e9032c0b56ead164869a2d5526f1ee"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "READ",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "READ",
+        "grammarRule": "FileStatement",
+        "sourceText": "READ XREF-FILE INTO CARD-XREF-RECORD KEY IS FD-XREF-ACCT-ID",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 394,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "FileStatement",
+          "children": [
+            {
+              "token": "READ"
+            },
+            {
+              "token": "XREF-FILE"
+            },
+            {
+              "token": "INTO"
+            },
+            {
+              "token": "CARD-XREF-RECORD"
+            },
+            {
+              "token": "KEY"
+            },
+            {
+              "token": "IS"
+            },
+            {
+              "token": "FD-XREF-ACCT-ID"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              394,
+              12
+            ],
+            "end": [
+              395,
+              34
+            ]
+          },
+          "textSha256": "f2f6e49c123c156c6f6771fc3d4e8383df305d4205fb8a19f623137b5dcd53d1"
+        },
+        "fileOperands": [
+          "XREF-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "XREF-FILE",
+            "assignment": "XREFFILE",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-XREFFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "XREF-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "XREFFILE"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-XREF-CARD-NUM"
+                },
+                {
+                  "token": "ALTERNATE"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-XREF-ACCT-ID"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "XREFFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  34,
+                  12
+                ],
+                "end": [
+                  39,
+                  50
+                ]
+              },
+              "textSha256": "2291ba55e3348deb68676ca51116f5ff04915430165c6ba1d3f7f7a57e99690e"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "XREF-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  69,
+                  8
+                ],
+                "end": [
+                  69,
+                  21
+                ]
+              },
+              "textSha256": "d54305c57aa4ace29a326d4a7ff67e653ad23ab975d47b6a6d56bfb0caf07769"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "READ",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "READ",
+        "grammarRule": "FileStatement",
+        "sourceText": "READ DISCGRP-FILE INTO DIS-GROUP-RECORD",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 416,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "FileStatement",
+          "children": [
+            {
+              "token": "READ"
+            },
+            {
+              "token": "DISCGRP-FILE"
+            },
+            {
+              "token": "INTO"
+            },
+            {
+              "token": "DIS-GROUP-RECORD"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              416,
+              12
+            ],
+            "end": [
+              416,
+              50
+            ]
+          },
+          "textSha256": "38f296bec02e4da47310717bfe75aa5f928f6c750d24cb77205f08eb0c22fa23"
+        },
+        "fileOperands": [
+          "DISCGRP-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "DISCGRP-FILE",
+            "assignment": "DISCGRP",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-DISCGRP-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "DISCGRP"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-DISCGRP-KEY"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "DISCGRP-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  47,
+                  12
+                ],
+                "end": [
+                  51,
+                  49
+                ]
+              },
+              "textSha256": "124705c2f1a11dac484f232daf794e256258ae953bd4f43bf07b62e65d4c1eac"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  76,
+                  8
+                ],
+                "end": [
+                  76,
+                  24
+                ]
+              },
+              "textSha256": "f2d80522fcc63fc61d1803a7681e5ea6e82bdea6453633d5911d655bc8fb48c4"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "READ",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "READ",
+        "grammarRule": "FileStatement",
+        "sourceText": "READ DISCGRP-FILE INTO DIS-GROUP-RECORD",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 444,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "FileStatement",
+          "children": [
+            {
+              "token": "READ"
+            },
+            {
+              "token": "DISCGRP-FILE"
+            },
+            {
+              "token": "INTO"
+            },
+            {
+              "token": "DIS-GROUP-RECORD"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              444,
+              12
+            ],
+            "end": [
+              444,
+              50
+            ]
+          },
+          "textSha256": "38f296bec02e4da47310717bfe75aa5f928f6c750d24cb77205f08eb0c22fa23"
+        },
+        "fileOperands": [
+          "DISCGRP-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "DISCGRP-FILE",
+            "assignment": "DISCGRP",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-DISCGRP-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "DISCGRP"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-DISCGRP-KEY"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "DISCGRP-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  47,
+                  12
+                ],
+                "end": [
+                  51,
+                  49
+                ]
+              },
+              "textSha256": "124705c2f1a11dac484f232daf794e256258ae953bd4f43bf07b62e65d4c1eac"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  76,
+                  8
+                ],
+                "end": [
+                  76,
+                  24
+                ]
+              },
+              "textSha256": "f2d80522fcc63fc61d1803a7681e5ea6e82bdea6453633d5911d655bc8fb48c4"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "WRITE",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "WRITE",
+        "grammarRule": "FileStatement",
+        "sourceText": "WRITE FD-TRANFILE-REC FROM TRAN-RECORD",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 500,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "FileStatement",
+          "children": [
+            {
+              "token": "WRITE"
+            },
+            {
+              "token": "FD-TRANFILE-REC"
+            },
+            {
+              "token": "FROM"
+            },
+            {
+              "token": "TRAN-RECORD"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              500,
+              12
+            ],
+            "end": [
+              500,
+              49
+            ]
+          },
+          "textSha256": "e76439bc3904a28ad9f8915c795326deaaaa365556c9785f56ef51a821c30305"
+        },
+        "fileOperands": [
+          "FD-TRANFILE-REC"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "TRANSACT-FILE",
+            "assignment": "TRANSACT",
+            "organization": "SEQUENTIAL",
+            "accessMode": "SEQUENTIAL",
+            "records": [
+              "FD-TRANFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "TRANSACT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "TRANSACT"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "TRANFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  53,
+                  12
+                ],
+                "end": [
+                  56,
+                  50
+                ]
+              },
+              "textSha256": "f2263f60c9e6c3d38396319d9f1e00661e8f2201a51616c6171eeb74b9d2ab15"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "TRANSACT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  89,
+                  8
+                ],
+                "end": [
+                  89,
+                  25
+                ]
+              },
+              "textSha256": "ab8717ce4b760259d62813378796780acce96a2c4e3608fb1c9e27357af794ce"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "CLOSE",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "CLOSE",
+        "grammarRule": "CloseStatement",
+        "sourceText": "CLOSE TCATBAL-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 524,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "CloseStatement",
+          "children": [
+            {
+              "token": "CLOSE"
+            },
+            {
+              "token": "TCATBAL-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              524,
+              12
+            ],
+            "end": [
+              524,
+              29
+            ]
+          },
+          "textSha256": "a8473b3f6e29f5d63b56de8a02a8309cbfce2d332fa241a44203eb93d151b845"
+        },
+        "fileOperands": [
+          "TCATBAL-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "TCATBAL-FILE",
+            "assignment": "TCATBALF",
+            "organization": "INDEXED",
+            "accessMode": "SEQUENTIAL",
+            "records": [
+              "FD-TRAN-CAT-BAL-RECORD"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "TCATBAL-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "TCATBALF"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-TRAN-CAT-KEY"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "TCATBALF-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  28,
+                  12
+                ],
+                "end": [
+                  32,
+                  50
+                ]
+              },
+              "textSha256": "e79df0d095539b3731ae05974189afeff4fa074fbe24afd73971afb4413db6bb"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "TCATBAL-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  61,
+                  8
+                ],
+                "end": [
+                  61,
+                  24
+                ]
+              },
+              "textSha256": "b6ebb7d88a5c94d2864dab8224e63aca57583887baf223e74c5e106a996aded0"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "CLOSE",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "CLOSE",
+        "grammarRule": "CloseStatement",
+        "sourceText": "CLOSE XREF-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 543,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "CloseStatement",
+          "children": [
+            {
+              "token": "CLOSE"
+            },
+            {
+              "token": "XREF-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              543,
+              12
+            ],
+            "end": [
+              543,
+              26
+            ]
+          },
+          "textSha256": "cbe6a32cc5523f3dfff45a8797e8eccfafb11393ba4fe0effc6a832f32e34be6"
+        },
+        "fileOperands": [
+          "XREF-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "XREF-FILE",
+            "assignment": "XREFFILE",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-XREFFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "XREF-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "XREFFILE"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-XREF-CARD-NUM"
+                },
+                {
+                  "token": "ALTERNATE"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-XREF-ACCT-ID"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "XREFFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  34,
+                  12
+                ],
+                "end": [
+                  39,
+                  50
+                ]
+              },
+              "textSha256": "2291ba55e3348deb68676ca51116f5ff04915430165c6ba1d3f7f7a57e99690e"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "XREF-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  69,
+                  8
+                ],
+                "end": [
+                  69,
+                  21
+                ]
+              },
+              "textSha256": "d54305c57aa4ace29a326d4a7ff67e653ad23ab975d47b6a6d56bfb0caf07769"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "CLOSE",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "CLOSE",
+        "grammarRule": "CloseStatement",
+        "sourceText": "CLOSE DISCGRP-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 561,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "CloseStatement",
+          "children": [
+            {
+              "token": "CLOSE"
+            },
+            {
+              "token": "DISCGRP-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              561,
+              12
+            ],
+            "end": [
+              561,
+              29
+            ]
+          },
+          "textSha256": "fce8a2e49be5355d6ca81763c90f06227bbe3c37cfad55c90d5ebe3fcb084e49"
+        },
+        "fileOperands": [
+          "DISCGRP-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "DISCGRP-FILE",
+            "assignment": "DISCGRP",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-DISCGRP-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "DISCGRP"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-DISCGRP-KEY"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "DISCGRP-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  47,
+                  12
+                ],
+                "end": [
+                  51,
+                  49
+                ]
+              },
+              "textSha256": "124705c2f1a11dac484f232daf794e256258ae953bd4f43bf07b62e65d4c1eac"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "DISCGRP-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  76,
+                  8
+                ],
+                "end": [
+                  76,
+                  24
+                ]
+              },
+              "textSha256": "f2d80522fcc63fc61d1803a7681e5ea6e82bdea6453633d5911d655bc8fb48c4"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "CLOSE",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "CLOSE",
+        "grammarRule": "CloseStatement",
+        "sourceText": "CLOSE ACCOUNT-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 579,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "CloseStatement",
+          "children": [
+            {
+              "token": "CLOSE"
+            },
+            {
+              "token": "ACCOUNT-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              579,
+              12
+            ],
+            "end": [
+              579,
+              29
+            ]
+          },
+          "textSha256": "370bc5e3f2077f632a49512b04492642279ff979930cb65d8a2df1230f522da4"
+        },
+        "fileOperands": [
+          "ACCOUNT-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "ACCOUNT-FILE",
+            "assignment": "ACCTFILE",
+            "organization": "INDEXED",
+            "accessMode": "RANDOM",
+            "records": [
+              "FD-ACCTFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "ACCTFILE"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "INDEXED"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "RANDOM"
+                },
+                {
+                  "token": "RECORD"
+                },
+                {
+                  "token": "KEY"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "FD-ACCT-ID"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "ACCTFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  41,
+                  12
+                ],
+                "end": [
+                  45,
+                  50
+                ]
+              },
+              "textSha256": "6c4c9b7e94f6ce76ec1b3b00a6c1698d25b32f3864e2b4686f0b6b6b684f918e"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "ACCOUNT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  84,
+                  8
+                ],
+                "end": [
+                  84,
+                  24
+                ]
+              },
+              "textSha256": "ee3ec74e34dc8333ac5d245d4b4138d409e9032c0b56ead164869a2d5526f1ee"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "FILE_IO",
+      "operation": "CLOSE",
+      "evidence": {
+        "kind": "FILE_IO",
+        "operation": "CLOSE",
+        "grammarRule": "CloseStatement",
+        "sourceText": "CLOSE TRANSACT-FILE",
+        "coordinateSpace": "expanded-parser-input",
+        "line": 597,
+        "column": 12,
+        "runtimeMapping": "unverified",
+        "syntax": {
+          "node": "CloseStatement",
+          "children": [
+            {
+              "token": "CLOSE"
+            },
+            {
+              "token": "TRANSACT-FILE"
+            }
+          ],
+          "range": {
+            "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+            "start": [
+              597,
+              12
+            ],
+            "end": [
+              597,
+              30
+            ]
+          },
+          "textSha256": "734aae01bad8c7380d724562837504579d1bd929bc859dcc75f35edcc0d2dd2e"
+        },
+        "fileOperands": [
+          "TRANSACT-FILE"
+        ],
+        "resourceBindings": [
+          {
+            "kind": "COBOL_FILE",
+            "name": "TRANSACT-FILE",
+            "assignment": "TRANSACT",
+            "organization": "SEQUENTIAL",
+            "accessMode": "SEQUENTIAL",
+            "records": [
+              "FD-TRANFILE-REC"
+            ],
+            "definitionScope": "expanded-parser-input",
+            "definitionSyntax": {
+              "node": "FileControlEntry",
+              "children": [
+                {
+                  "token": "SELECT"
+                },
+                {
+                  "node": "FileName",
+                  "children": [
+                    {
+                      "token": "TRANSACT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "ASSIGN"
+                },
+                {
+                  "token": "TO"
+                },
+                {
+                  "token": "TRANSACT"
+                },
+                {
+                  "token": "ORGANIZATION"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "ACCESS"
+                },
+                {
+                  "token": "MODE"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "SEQUENTIAL"
+                },
+                {
+                  "token": "FILE"
+                },
+                {
+                  "token": "STATUS"
+                },
+                {
+                  "token": "IS"
+                },
+                {
+                  "token": "TRANFILE-STATUS"
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  53,
+                  12
+                ],
+                "end": [
+                  56,
+                  50
+                ]
+              },
+              "textSha256": "f2263f60c9e6c3d38396319d9f1e00661e8f2201a51616c6171eeb74b9d2ab15"
+            },
+            "descriptionSyntax": {
+              "node": "FileDescriptionEntry",
+              "children": [
+                {
+                  "token": "FD"
+                },
+                {
+                  "node": "FileDescriptionName",
+                  "children": [
+                    {
+                      "token": "TRANSACT-FILE"
+                    }
+                  ]
+                },
+                {
+                  "token": "."
+                }
+              ],
+              "range": {
+                "path": "/home/lab/sf/source/.rekt-staging/.all/.dependency-input/carddemo/cbl/CBACT04C.cbl/CBACT04C.cbl",
+                "start": [
+                  89,
+                  8
+                ],
+                "end": [
+                  89,
+                  25
+                ]
+              },
+              "textSha256": "ab8717ce4b760259d62813378796780acce96a2c4e3608fb1c9e27357af794ce"
+            },
+            "runtimeMapping": "unverified"
+          }
+        ],
+        "bindingStatus": "complete"
+      }
+    },
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "kind": "EXTERNAL_RUNTIME",
+      "operation": "CEE3ABD",
+      "evidence": {
+        "profileName": "carddemo-v1",
+        "profileKind": "target-port",
+        "sourcePath": "/home/lab/sf/contracts/estates/carddemo.json",
+        "sourceSha256": "301fd319ae53057a6e16aa0dba69ab1f2d82d7012d840dbccf7a2a6dec438e57",
+        "name": "CEE3ABD",
+        "definition": {
+          "kind": "documented-platform-service",
+          "platform": "IBM z/OS Language Environment",
+          "documentation": [
+            "https://www.ibm.com/docs/en/zos/3.1.0?topic=services-cee3abdterminate-enclave-abend"
+          ],
+          "parameters": [
+            {
+              "name": "abcode",
+              "passing": "BY REFERENCE",
+              "direction": "in",
+              "representation": "fullword binary integer",
+              "meaning": "Abend code to issue, no greater than 4095"
+            },
+            {
+              "name": "clean-up",
+              "passing": "BY REFERENCE",
+              "direction": "in",
+              "representation": "fullword binary integer",
+              "meaning": "0 abends without clean-up; 1 to 5 abend with enclave termination processing and the documented CEEDUMP/system dump variations; illegal values abend without clean-up"
+            }
+          ],
+          "semantics": {
+            "control": "No return to the caller; the enclave terminates with the supplied abend code.",
+            "condition": "No condition or feedback token is associated with this service.",
+            "cleanUp": "Preserve the caller\u0027s clean-up value; termination handlers, dumps and user exits depend on it and on the TERMTHDACT runtime option, which this profile does not infer.",
+            "target": "Map to an abnormal process or job termination that carries the abend code; do not convert it into a recoverable exception that returns to the caller."
+          }
+        },
+        "runtimeMapping": "unverified",
+        "resolutionKind": "documented-platform-contract"
+      }
+    }
+  ],
+  "metrics": {
+    "totalPrograms": 1,
+    "totalCopybooks": 5,
+    "totalDependencies": 6,
+    "averageDependenciesPerProgram": 6,
+    "mostUsedCopybook": "CVACT01Y.cpy",
+    "mostUsedCopybookCount": 1,
+    "circularDependencies": []
+  },
+  "createdAt": "2026-12-20T11:19:28.8821934Z"
+}

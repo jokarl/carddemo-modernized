@@ -1,0 +1,662 @@
+[
+  {
+    "job": "CBPAUP0J",
+    "file": "app-authorization-ims-db2-mq/jcl/CBPAUP0J.jcl",
+    "type": "Cbpaup0j",
+    "programs": [
+      "DFSRRC00"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "DFSRRC00"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "DFSRRC00"
+    ]
+  },
+  {
+    "job": "DBPAUTP0",
+    "file": "app-authorization-ims-db2-mq/jcl/DBPAUTP0.jcl",
+    "type": "Dbpautp0",
+    "programs": [
+      "DFSRRC00"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "DFSRRC00"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "DFSRRC00"
+    ]
+  },
+  {
+    "job": "LOADPADB",
+    "file": "app-authorization-ims-db2-mq/jcl/LOADPADB.JCL",
+    "type": "Loadpadb",
+    "programs": [
+      "DFSRRC00"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "DFSRRC00"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "DFSRRC00"
+    ]
+  },
+  {
+    "job": "UNLDGSAM",
+    "file": "app-authorization-ims-db2-mq/jcl/UNLDGSAM.JCL",
+    "type": "Unldgsam",
+    "programs": [
+      "DFSRRC00"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "DFSRRC00"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "DFSRRC00"
+    ]
+  },
+  {
+    "job": "UNLDPADB",
+    "file": "app-authorization-ims-db2-mq/jcl/UNLDPADB.JCL",
+    "type": "Unldpadb",
+    "programs": [
+      "DFSRRC00"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "DFSRRC00"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "DFSRRC00"
+    ]
+  },
+  {
+    "job": "CREADB2",
+    "file": "app-transaction-type-db2/jcl/CREADB21.jcl",
+    "type": "Creadb2",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "FREEPLN",
+      "CRCRDDB",
+      "RUNTEP2",
+      "LDTCCAT"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "MNTTRDB2",
+    "file": "app-transaction-type-db2/jcl/MNTTRDB2.jcl",
+    "type": "Mnttrdb2",
+    "programs": [
+      "COBTUPDT"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "COBTUPDT"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TRANEXTR",
+    "file": "app-transaction-type-db2/jcl/TRANEXTR.jcl",
+    "type": "Tranextr",
+    "programs": [
+      "DSNTIAUL"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "DSNTIAUL"
+    ],
+    "stepsNotRunnable": [
+      "STEP10",
+      "STEP20"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "DSNTIAUL"
+    ]
+  },
+  {
+    "job": "ACCTFILE",
+    "file": "jcl/ACCTFILE.jcl",
+    "type": "Acctfile",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "CARDFILE",
+    "file": "jcl/CARDFILE.jcl",
+    "type": "Cardfile",
+    "programs": [
+      "SDSF"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "SDSF"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "SDSF"
+    ]
+  },
+  {
+    "job": "CBADMCDJ",
+    "file": "jcl/CBADMCDJ.jcl",
+    "type": "Cbadmcdj",
+    "programs": [
+      "DFHCSDUP"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "DFHCSDUP"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "DFHCSDUP"
+    ]
+  },
+  {
+    "job": "CBEXPORT",
+    "file": "jcl/CBEXPORT.jcl",
+    "type": "Cbexport",
+    "programs": [
+      "CBEXPORT"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBEXPORT"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "CBIMPORT",
+    "file": "jcl/CBIMPORT.jcl",
+    "type": "Cbimport",
+    "programs": [
+      "CBIMPORT"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBIMPORT"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "CLOSEFIL",
+    "file": "jcl/CLOSEFIL.jcl",
+    "type": "Closefil",
+    "programs": [
+      "SDSF"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "SDSF"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "SDSF"
+    ]
+  },
+  {
+    "job": "COMBTRAN",
+    "file": "jcl/COMBTRAN.jcl",
+    "type": "Combtran",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "STEP05R"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "CREASTMT",
+    "file": "jcl/CREASTMT.JCL",
+    "type": "Creastmt",
+    "programs": [
+      "CBSTM03A"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBSTM03A"
+    ],
+    "stepsNotRunnable": [
+      "STEP010"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "CUSTFILE",
+    "file": "jcl/CUSTFILE.jcl",
+    "type": "Custfile",
+    "programs": [
+      "SDSF"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "SDSF"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "SDSF"
+    ]
+  },
+  {
+    "job": "DALYREJS",
+    "file": "jcl/DALYREJS.jcl",
+    "type": "Dalyrejs",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "DEFCUST",
+    "file": "jcl/DEFCUST.jcl",
+    "type": "Defcust",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "DEFGDGB",
+    "file": "jcl/DEFGDGB.jcl",
+    "type": "Defgdgb",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "DEFGDGD",
+    "file": "jcl/DEFGDGD.jcl",
+    "type": "Defgdgd",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "STEP20",
+      "STEP40",
+      "STEP60"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "DISCGRP",
+    "file": "jcl/DISCGRP.jcl",
+    "type": "Discgrp",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "DUSRSECJ",
+    "file": "jcl/DUSRSECJ.jcl",
+    "type": "Dusrsecj",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "STEP01"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "ESDSRRDS",
+    "file": "jcl/ESDSRRDS.jcl",
+    "type": "Esdsrrds",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "STEP01"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "FTPJCLS",
+    "file": "jcl/FTPJCL.JCL",
+    "type": "Ftpjcls",
+    "programs": [
+      "FTP"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "FTP"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "FTP"
+    ]
+  },
+  {
+    "job": "INTCALC",
+    "file": "jcl/INTCALC.jcl",
+    "type": "Intcalc",
+    "programs": [
+      "CBACT04C"
+    ],
+    "programsImplemented": [
+      "CBACT04C"
+    ],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "INTRDRJ1",
+    "file": "jcl/INTRDRJ1.JCL",
+    "type": "Intrdrj1",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "STEP01"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "INTRDRJ2",
+    "file": "jcl/INTRDRJ2.JCL",
+    "type": "Intrdrj2",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "OPENFIL",
+    "file": "jcl/OPENFIL.jcl",
+    "type": "Openfil",
+    "programs": [
+      "SDSF"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "SDSF"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "SDSF"
+    ]
+  },
+  {
+    "job": "POSTTRAN",
+    "file": "jcl/POSTTRAN.jcl",
+    "type": "Posttran",
+    "programs": [
+      "CBTRN02C"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBTRN02C"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "PRTCATBL",
+    "file": "jcl/PRTCATBL.jcl",
+    "type": "Prtcatbl",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "STEP10R"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "READACCT",
+    "file": "jcl/READACCT.jcl",
+    "type": "Readacct",
+    "programs": [
+      "CBACT01C"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBACT01C"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "READCARD",
+    "file": "jcl/READCARD.jcl",
+    "type": "Readcard",
+    "programs": [
+      "CBACT02C"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBACT02C"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "READCUST",
+    "file": "jcl/READCUST.jcl",
+    "type": "Readcust",
+    "programs": [
+      "CBCUS01C"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBCUS01C"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "READXREF",
+    "file": "jcl/READXREF.jcl",
+    "type": "Readxref",
+    "programs": [
+      "CBACT03C"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBACT03C"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "REPTFILE",
+    "file": "jcl/REPTFILE.jcl",
+    "type": "Reptfile",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TCATBALF",
+    "file": "jcl/TCATBALF.jcl",
+    "type": "Tcatbalf",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TRANBKP",
+    "file": "jcl/TRANBKP.jcl",
+    "type": "Tranbkp",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TRANCATG",
+    "file": "jcl/TRANCATG.jcl",
+    "type": "Trancatg",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TRANFILE",
+    "file": "jcl/TRANFILE.jcl",
+    "type": "Tranfile",
+    "programs": [
+      "SDSF"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "SDSF"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": [
+      "SDSF"
+    ]
+  },
+  {
+    "job": "TRANIDX",
+    "file": "jcl/TRANIDX.jcl",
+    "type": "Tranidx",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TRANREPT",
+    "file": "jcl/TRANREPT.jcl",
+    "type": "Tranrept",
+    "programs": [
+      "CBTRN03C"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "CBTRN03C"
+    ],
+    "stepsNotRunnable": [
+      "STEP05R"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TRANTYPE",
+    "file": "jcl/TRANTYPE.jcl",
+    "type": "Trantype",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "TXT2PDF1",
+    "file": "jcl/TXT2PDF1.JCL",
+    "type": "Txt2pdf1",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [
+      "TXT2PDF"
+    ],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "WAITSTEP",
+    "file": "jcl/WAITSTEP.jcl",
+    "type": "Waitstep",
+    "programs": [
+      "COBSWAIT"
+    ],
+    "programsImplemented": [],
+    "programsMissing": [
+      "COBSWAIT"
+    ],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  },
+  {
+    "job": "XREFFILE",
+    "file": "jcl/XREFFILE.jcl",
+    "type": "Xreffile",
+    "programs": [],
+    "programsImplemented": [],
+    "programsMissing": [],
+    "stepsNotRunnable": [],
+    "diagnostics": [],
+    "programsWithoutSource": []
+  }
+]

@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-20T11:23:23.9358611+00:00",
+  "targetLanguage": "C#",
+  "threshold": 0.75,
+  "onLowScore": "warn",
+  "programs": [
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "generatedFile": "Cbact04cService.cs",
+      "outcome": "Evaluated",
+      "notEvaluatedReason": null,
+      "provenance": "RektNative",
+      "structuralConfidence": 0.95,
+      "score": 0.9642,
+      "isDiagnosticStub": false,
+      "evidenceNotes": [
+        "14 unreferenced copybook data field(s) excluded (declared in included copybooks and not referenced in CBACT04C.cbl)."
+      ],
+      "lostAxes": [],
+      "failed": false,
+      "repairAttempts": 0,
+      "acceptedRepairs": 0,
+      "repairNote": null,
+      "repairBatches": 0,
+      "tooLargeToRepair": [],
+      "axes": [
+        {
+          "name": "procedures",
+          "weight": 0.4,
+          "expected": 22,
+          "matchedInCode": 22,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": 1,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "dataFields",
+          "weight": 0.25,
+          "expected": 115,
+          "matchedInCode": 101,
+          "matchedInCommentsOnly": 0,
+          "missing": 14,
+          "excluded": 14,
+          "coverage": 0.8782608695652174,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "callTargets",
+          "weight": 0.2,
+          "expected": 1,
+          "matchedInCode": 1,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": 1,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "sqlTables",
+          "weight": 0.15,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        }
+      ],
+      "gaps": [
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-YYYY",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-STREEP-1",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-MM",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-STREEP-2",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-DD",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-STREEP-3",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-HH",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-DOT-1",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-MIN",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-DOT-2",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-SS",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-DOT-3",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-MIL",
+          "kind": "Missing",
+          "detail": null
+        },
+        {
+          "axis": "dataFields",
+          "symbol": "DB2-REST",
+          "kind": "Missing",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "program": "carddemo/cpy/CVTRA01Y.cpy",
+      "generatedFile": "Cvtra01y.cs",
+      "outcome": "Evaluated",
+      "notEvaluatedReason": null,
+      "provenance": "SourceDeclared",
+      "structuralConfidence": 0.8,
+      "score": 1,
+      "isDiagnosticStub": false,
+      "evidenceNotes": [
+        "Direct copybook members only; nested COPY expansion and storage-layout equivalence are not measured."
+      ],
+      "lostAxes": [],
+      "failed": false,
+      "repairAttempts": 0,
+      "acceptedRepairs": 0,
+      "repairNote": null,
+      "repairBatches": 0,
+      "tooLargeToRepair": [],
+      "axes": [
+        {
+          "name": "procedures",
+          "weight": 0.4,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "dataFields",
+          "weight": 0.25,
+          "expected": 5,
+          "matchedInCode": 5,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": 1,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "callTargets",
+          "weight": 0.2,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "sqlTables",
+          "weight": 0.15,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "program": "carddemo/cpy/CVACT03Y.cpy",
+      "generatedFile": "Cvact03y.cs",
+      "outcome": "Evaluated",
+      "notEvaluatedReason": null,
+      "provenance": "SourceDeclared",
+      "structuralConfidence": 0.8,
+      "score": 1,
+      "isDiagnosticStub": false,
+      "evidenceNotes": [
+        "Direct copybook members only; nested COPY expansion and storage-layout equivalence are not measured."
+      ],
+      "lostAxes": [],
+      "failed": false,
+      "repairAttempts": 0,
+      "acceptedRepairs": 0,
+      "repairNote": null,
+      "repairBatches": 0,
+      "tooLargeToRepair": [],
+      "axes": [
+        {
+          "name": "procedures",
+          "weight": 0.4,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "dataFields",
+          "weight": 0.25,
+          "expected": 3,
+          "matchedInCode": 3,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": 1,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "callTargets",
+          "weight": 0.2,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "sqlTables",
+          "weight": 0.15,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "program": "carddemo/cpy/CVTRA02Y.cpy",
+      "generatedFile": "Cvtra02y.cs",
+      "outcome": "Evaluated",
+      "notEvaluatedReason": null,
+      "provenance": "SourceDeclared",
+      "structuralConfidence": 0.8,
+      "score": 1,
+      "isDiagnosticStub": false,
+      "evidenceNotes": [
+        "Direct copybook members only; nested COPY expansion and storage-layout equivalence are not measured."
+      ],
+      "lostAxes": [],
+      "failed": false,
+      "repairAttempts": 0,
+      "acceptedRepairs": 0,
+      "repairNote": null,
+      "repairBatches": 0,
+      "tooLargeToRepair": [],
+      "axes": [
+        {
+          "name": "procedures",
+          "weight": 0.4,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "dataFields",
+          "weight": 0.25,
+          "expected": 5,
+          "matchedInCode": 5,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": 1,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "callTargets",
+          "weight": 0.2,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "sqlTables",
+          "weight": 0.15,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "program": "carddemo/cpy/CVACT01Y.cpy",
+      "generatedFile": "Cvact01y.cs",
+      "outcome": "Evaluated",
+      "notEvaluatedReason": null,
+      "provenance": "SourceDeclared",
+      "structuralConfidence": 0.8,
+      "score": 1,
+      "isDiagnosticStub": false,
+      "evidenceNotes": [
+        "Direct copybook members only; nested COPY expansion and storage-layout equivalence are not measured."
+      ],
+      "lostAxes": [],
+      "failed": false,
+      "repairAttempts": 0,
+      "acceptedRepairs": 0,
+      "repairNote": null,
+      "repairBatches": 0,
+      "tooLargeToRepair": [],
+      "axes": [
+        {
+          "name": "procedures",
+          "weight": 0.4,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "dataFields",
+          "weight": 0.25,
+          "expected": 12,
+          "matchedInCode": 12,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": 1,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "callTargets",
+          "weight": 0.2,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "sqlTables",
+          "weight": 0.15,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "program": "carddemo/cpy/CVTRA05Y.cpy",
+      "generatedFile": "Cvtra05y.cs",
+      "outcome": "Evaluated",
+      "notEvaluatedReason": null,
+      "provenance": "SourceDeclared",
+      "structuralConfidence": 0.8,
+      "score": 1,
+      "isDiagnosticStub": false,
+      "evidenceNotes": [
+        "Direct copybook members only; nested COPY expansion and storage-layout equivalence are not measured."
+      ],
+      "lostAxes": [],
+      "failed": false,
+      "repairAttempts": 0,
+      "acceptedRepairs": 0,
+      "repairNote": null,
+      "repairBatches": 0,
+      "tooLargeToRepair": [],
+      "axes": [
+        {
+          "name": "procedures",
+          "weight": 0.4,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "dataFields",
+          "weight": 0.25,
+          "expected": 13,
+          "matchedInCode": 13,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": 1,
+          "totalLoss": false,
+          "note": null
+        },
+        {
+          "name": "callTargets",
+          "weight": 0.2,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        },
+        {
+          "name": "sqlTables",
+          "weight": 0.15,
+          "expected": 0,
+          "matchedInCode": 0,
+          "matchedInCommentsOnly": 0,
+          "missing": 0,
+          "excluded": 0,
+          "coverage": null,
+          "totalLoss": false,
+          "note": "No symbols of this kind in the structural context."
+        }
+      ],
+      "gaps": []
+    }
+  ],
+  "evaluatedCount": 6,
+  "notEvaluatedCount": 0,
+  "belowThresholdCount": 0,
+  "averageScore": 0.994,
+  "reducedEvidenceCount": 6
+}

@@ -1,0 +1,14 @@
+<!-- Generated alongside the converted sources in this folder, so the run can be
+     compiled without a project file being written by hand. It declares only the
+     packages the generated code was observed to use. Overwritten on each run. -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Converted programs are libraries; no entry point is generated. -->
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+
+</Project>
