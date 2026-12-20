@@ -1,0 +1,23 @@
+name: Convert a COBOL program
+description: The factory converts one batch program, tests it against the original and opens a pull request.
+title: "Convert "
+labels: ["cobol-conversion"]
+body:
+  - type: dropdown
+    id: program
+    attributes:
+      label: Program
+      description: Batch programs with a test set generated from the original.
+      options: [CBACT04C, CBTRN02C]
+    validations: {required: true}
+  - type: dropdown
+    id: language
+    attributes:
+      label: Target language
+      options: ["C#", "Java"]
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything the reviewer should know. The factory does not read this.

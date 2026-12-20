@@ -1,0 +1,4 @@
+# Every change needs a code owner's approval (ruleset on main). The factory's GitHub App is never
+# a code owner, and the app has no permission to change this file or the workflows.
+*          @jokarl
+/.github/  @jokarl

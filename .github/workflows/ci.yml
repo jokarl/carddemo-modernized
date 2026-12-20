@@ -1,0 +1,30 @@
+# Builds every converted project on pull requests and on main. Equivalence with the original is
+# tested by the factory's harness, against the original's recorded results; the evidence is in each
+# program's EVIDENCE.md. This check makes sure what is merged also builds outside the factory.
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - name: Build converted projects
+        run: |
+          set -euo pipefail
+          n=0
+          while IFS= read -r p; do echo "::group::$p"; dotnet build "$p" -c Release -nologo; echo "::endgroup::"; n=$((n+1)); done < <(find modernized -name '*.csproj')
+          while IFS= read -r p; do d=$(dirname "$p"); echo "::group::$d"; (cd "$d" && mvn -q -B -DskipTests package); echo "::endgroup::"; n=$((n+1)); done < <(find modernized -name pom.xml)
+          echo "built $n project(s)"
