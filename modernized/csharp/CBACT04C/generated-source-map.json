@@ -1,0 +1,32 @@
+[
+  {
+    "source": "carddemo/cbl/CBACT04C.cbl",
+    "generated": "Modernized/Carddemo/Cbact04cService.cs",
+    "kind": "program"
+  },
+  {
+    "source": "carddemo/cpy/CVTRA01Y.cpy",
+    "generated": "Modernized/Shared/Cvtra01y.cs",
+    "kind": "copybook"
+  },
+  {
+    "source": "carddemo/cpy/CVACT03Y.cpy",
+    "generated": "Modernized/Shared/Cvact03y.cs",
+    "kind": "copybook"
+  },
+  {
+    "source": "carddemo/cpy/CVTRA02Y.cpy",
+    "generated": "Modernized/Shared/Cvtra02y.cs",
+    "kind": "copybook"
+  },
+  {
+    "source": "carddemo/cpy/CVACT01Y.cpy",
+    "generated": "Modernized/Shared/Cvact01y.cs",
+    "kind": "copybook"
+  },
+  {
+    "source": "carddemo/cpy/CVTRA05Y.cpy",
+    "generated": "Modernized/Shared/Cvtra05y.cs",
+    "kind": "copybook"
+  }
+]
