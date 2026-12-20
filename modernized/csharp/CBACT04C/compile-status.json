@@ -1,0 +1,17 @@
+{
+  "Compiled": true,
+  "Measured": true,
+  "FailureReason": null,
+  "Rounds": [
+    {
+      "Round": 0,
+      "Errors": 0,
+      "FilesRepaired": 0,
+      "RepairsRejected": 0,
+      "ByCode": {},
+      "RolledBack": false
+    }
+  ],
+  "RemainingErrors": [],
+  "ExternalContracts": []
+}

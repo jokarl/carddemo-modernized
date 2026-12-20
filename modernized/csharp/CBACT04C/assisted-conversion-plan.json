@@ -1,0 +1,98 @@
+{
+  "programs": [
+    {
+      "program": "carddemo/cbl/CBACT04C.cbl",
+      "label": "verified",
+      "labelTitle": "Verified",
+      "order": 1,
+      "assumptions": [],
+      "blocks": [],
+      "skipReasons": [],
+      "assumptionCount": 0,
+      "procedureLines": 416,
+      "assumptionLines": 0,
+      "assumptionShare": 0,
+      "callees": [],
+      "hashes": {
+        "source": "5084bb8b0c9a0f0199f737487ae1863f12e43cabbdc459a62b6b67bedc683cc4",
+        "export": "f03aa106fb33b927a3177085d1a69f205d5504bf6c2f73cad6bb296d514ef72b",
+        "definitions": "CA256C1D7039E3BD375A57101A2B0011C01BF70C4DA78A45C206379F717122D6"
+      },
+      "acceptedIssues": [],
+      "dependencyInputs": {
+        "items": [
+          {
+            "kind": "COPY",
+            "name": "CVACT01Y",
+            "status": "resolved",
+            "path": "/home/lab/sf/source/carddemo/cpy/CVACT01Y.cpy",
+            "scope": "local",
+            "reason": "Present; bytes match the recorded input hash. This alone does not establish parser coverage or runtime equivalence."
+          },
+          {
+            "kind": "COPY",
+            "name": "CVACT03Y",
+            "status": "resolved",
+            "path": "/home/lab/sf/source/carddemo/cpy/CVACT03Y.cpy",
+            "scope": "local",
+            "reason": "Present; bytes match the recorded input hash. This alone does not establish parser coverage or runtime equivalence."
+          },
+          {
+            "kind": "COPY",
+            "name": "CVTRA01Y",
+            "status": "resolved",
+            "path": "/home/lab/sf/source/carddemo/cpy/CVTRA01Y.cpy",
+            "scope": "local",
+            "reason": "Present; bytes match the recorded input hash. This alone does not establish parser coverage or runtime equivalence."
+          },
+          {
+            "kind": "COPY",
+            "name": "CVTRA02Y",
+            "status": "resolved",
+            "path": "/home/lab/sf/source/carddemo/cpy/CVTRA02Y.cpy",
+            "scope": "local",
+            "reason": "Present; bytes match the recorded input hash. This alone does not establish parser coverage or runtime equivalence."
+          },
+          {
+            "kind": "COPY",
+            "name": "CVTRA05Y",
+            "status": "resolved",
+            "path": "/home/lab/sf/source/carddemo/cpy/CVTRA05Y.cpy",
+            "scope": "local",
+            "reason": "Present; bytes match the recorded input hash. This alone does not establish parser coverage or runtime equivalence."
+          },
+          {
+            "kind": "RUNTIME_CONTRACT",
+            "name": "CEE3ABD",
+            "status": "configured",
+            "path": "/home/lab/sf/contracts/estates/carddemo.json",
+            "scope": "configured",
+            "reason": "Outside the selected source tree; consult the configured profile/contract and the separate strict evidence check. This inventory does not open that path."
+          }
+        ]
+      }
+    }
+  ],
+  "thresholds": {
+    "maxAssumptions": 12,
+    "maxShare": 0.5
+  },
+  "mode": "assisted",
+  "verified": true,
+  "needsReconversion": [],
+  "skippedCopybooks": [],
+  "sourceRoot": "/home/lab/sf/source",
+  "target": "C#",
+  "reconvertAll": true,
+  "carried": [],
+  "carriedFiles": [],
+  "unchanged": [],
+  "nothingToConvert": false,
+  "counts": {
+    "verified": 1,
+    "assumptions": 0,
+    "blocked": 0,
+    "skipped": 0
+  },
+  "topReasons": []
+}

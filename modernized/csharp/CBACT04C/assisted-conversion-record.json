@@ -1,0 +1,17 @@
+{
+  "programs": {
+    "carddemo/cbl/CBACT04C.cbl": {
+      "label": "verified",
+      "assumptions": [],
+      "hashes": {
+        "source": "5084bb8b0c9a0f0199f737487ae1863f12e43cabbdc459a62b6b67bedc683cc4",
+        "export": "f03aa106fb33b927a3177085d1a69f205d5504bf6c2f73cad6bb296d514ef72b",
+        "definitions": "CA256C1D7039E3BD375A57101A2B0011C01BF70C4DA78A45C206379F717122D6"
+      },
+      "convertedAt": "2026-12-20T11:49:19.5792381Z",
+      "convertedIn": "project"
+    }
+  },
+  "sourceRoot": "/home/lab/sf/source",
+  "target": "C#"
+}
